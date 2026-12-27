@@ -1,0 +1,10 @@
+body { margin:0; font-family:Arial,sans-serif; background:#f8f8f4; color:#1a1d24; }
+nav { display:flex; gap:20px; justify-content:flex-end; padding:20px; }
+nav a { color:#555; text-decoration:none; }
+main { max-width:850px; margin:auto; padding:24px; }
+h2 { color:#c2451e; }
+table { width:100%; border-collapse:collapse; }
+th, td { text-align:left; padding:8px; border-bottom:1px solid #ddd; }
+input { display:block; width:100%; padding:8px; margin:8px 0; }
+.btn, button { background:#182a47; color:#fff; padding:10px 18px; border:0; }
+@media print { nav, form, button { display:none; } }
